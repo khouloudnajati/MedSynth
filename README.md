@@ -93,9 +93,7 @@ The project uses DermaMNIST, derived from the HAM10000 dataset.
 
 ## Getting Started
 
-Clone the repository:
-
-`git clone https://github.com/khouloudnajati/MedSynth.git`
+Clone or download the repository using the GitHub Code menu.
 
 Navigate to the project directory:
 
@@ -117,17 +115,15 @@ Navigate to the project directory:
 - Limited number of training epochs.
 - Further evaluation is required to assess synthetic image quality and clinical relevance.
 
-## Authors
+## Future Improvements
 
-- [Khouloud Najati](https://github.com/khouloudnajati)
-- [Yasmine Ayat](https://github.com/Yasmineayat)
-
-**Institution:** École Marocaine des Sciences de l'Ingénieur (EMSI), Rabat.
-
-**Specialization:** Artificial Intelligence & Data Science.
-
-**Academic Year:** 2026–2027.
+- Increase the number of training epochs.
+- Train models using GPU acceleration.
+- Expand the training dataset.
+- Improve synthetic image quality.
+- Explore additional generative architectures.
+- Further evaluate the impact of synthetic data on minority-class classification.
 
 ## Disclaimer
 
-This project was developed for academic and research purposes only. Generated medical images are not intended for clinical diagnosis or medical decision-making.
+This project is intended for research and educational purposes only. Generated medical images are not intended for clinical diagnosis or medical decision-making.
